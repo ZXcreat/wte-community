@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #ffffff;
+  --color-text: #1f2937;
+  --color-text-secondary: #6b7280;
+  --color-border: #e5e7eb;
+  --color-card: #ffffff;
+  --color-primary: #ef4444;
+  --color-primary-hover: #dc2626;
+  --color-input-bg: #ffffff;
+  --color-input-border: #d1d5db;
+}
+
+.dark {
+  --color-bg: #111827;
+  --color-text: #f9fafb;
+  --color-text-secondary: #9ca3af;
+  --color-border: #374151;
+  --color-card: #1f2937;
+  --color-primary: #ef4444;
+  --color-primary-hover: #f87171;
+  --color-input-bg: #374151;
+  --color-input-border: #4b5563;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+}
+
+.input {
+  background-color: var(--color-input-bg);
+  border: 1px solid var(--color-input-border);
+  color: var(--color-text);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  ring: 2px solid var(--color-primary);
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
